@@ -1,0 +1,7 @@
+harbor==0.25.1
+openai>=1.0.0
+click>=8.1.0
+pytest>=7.0.0
+jinja2>=3.1.0
+pydantic>=2.0.0
+gitpython>=3.1.0
